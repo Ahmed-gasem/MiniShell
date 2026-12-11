@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Mini Shell",
+            "type": "shell",
+            "command": "make",
+            "group": "build",
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Run Mini Shell (GUI)",
+            "type": "shell",
+            "command": "make gui",
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Run Mini Shell (terminal)",
+            "type": "shell",
+            "command": "make run",
+            "problemMatcher": []
+        },
+        {
+            "label": "Test Mini Shell",
+            "type": "shell",
+            "command": "make test",
+            "group": "test",
+            "problemMatcher": []
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Mini Shell (GUI)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/gui/main.py",
+            "preLaunchTask": "Build Mini Shell",
+            "console": "integratedTerminal"
+        }
+    ]
+}
